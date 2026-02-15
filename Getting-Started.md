@@ -1,5 +1,5 @@
 # How to download the library?
-_ If you are new to modding with 3rd parties libraries, you probably want to take a closer look to the following._
+_If you are new to modding with 3rd parties libraries, you probably want to take a closer look to the following_.
 
 Add the Modrinth's Maven Repository in build.gradle:
 ```groovy
