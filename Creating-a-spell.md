@@ -34,6 +34,8 @@ In an utility class, copy this code, specifing your mod id and the requiered man
 ```
 Then you can specify some properties to this spelldef.
 ```java
-    public static final SpellDef<?> EXAMPLE= Registry.register(SpellRegistry.SPELL_TYPES,new Identifier(<MOD_ID>,"example"),new SpellDef<>(new ExampleSpell(),20).setCooldown(60).useTinted2dSymbol(0x50FF50).setRarity(Rarity.EPIC));
+    public static final SpellDef<?> EXAMPLE= Registry.register(SpellRegistry.SPELL_TYPES,new Identifier(<MOD_ID>,"example"),
+    new SpellDef<>(new ExampleSpell(),20)
+    .setCooldown(60).useTinted2dSymbol(0x50FF50).setRarity(Rarity.EPIC));
 
 ```
