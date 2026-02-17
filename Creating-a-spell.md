@@ -40,3 +40,9 @@ Then you can specify some properties to this spelldef.
     .setCooldown(60).useTinted2dSymbol(0x50FF50).setRarity(Rarity.EPIC));
 
 ```
+# Adding Texture
+A spells needs two textures: A simple one to draw onto the scroll containing the spell in GUI, and a regular one to represent the spell anywhere else. 
+When registering a spell, you can specify if your spell uses a tinted texture to render in GUI on scroll by calling ```.useTinted2dSymbol(<tint>,<texture-id>) ```. You can specify a texture or use the default texture (no 2nd argument). Otherwise, the spell will use a custom texture that has to be located at ```assets/<mod-id>/textures/item/spell/<spell-id>_simple.png ```.
+Then, the generic texture should be located at ```assets/<mod-id>/textures/item/spell/<spell-id>_simple.png ```. If you want instead a custom path (to use the texture of an item for example), you can specify it by calling ```.customSymbolPath(<texture-id>) ```.
+
+***
