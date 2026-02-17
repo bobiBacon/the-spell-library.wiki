@@ -29,7 +29,8 @@ This is the more basic implementation of the Spell class. However, it does nothi
 The next step of this creation will be to register this spell, as you do for every other elements in minecraft modding. We will register the ```SpellDef```, which contains a template to create instances of the spell. This allows to have multiple spell definitions that have the same kind of behaviour to have a single spell class. For example, we could create a class named ```HealingSpell```, and have a "minor heal" and a "major heal" spells. This will be developped more in a following chapter.
 In an utility class, copy this code, specifing your mod id and the requiered mana to cast this spell:
 ```java
-    public static final SpellDef<?> EXAMPLE= Registry.register(SpellRegistry.SPELL_TYPES,new Identifier(<MOD_ID>,"example"),new SpellDef<>(new ExampleSpell(),<mana>));
+    public static final SpellDef<?> EXAMPLE= Registry.register(SpellRegistry.SPELL_TYPES,new Identifier(<MOD_ID>,"example"),
+    new SpellDef<>(new ExampleSpell(),<mana>));
 
 ```
 Then you can specify some properties to this spelldef.
