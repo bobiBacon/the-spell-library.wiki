@@ -1,2 +1,2 @@
 **Welcome to the The Spell Library wiki!**
-This is a step-by-step tutorial to help you creating your own spells in minecraft using The Spell Library. It contains an easy guide to install the library.
+This is a step-by-step tutorial to help you creating your own spells and rituals in minecraft using The Spell Library. This mod is actualy in early development. By today, this wiki contains info on creating basic spells.
